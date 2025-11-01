@@ -18,6 +18,7 @@ const MessageSender = (props: any) => {
             textareaRef.current.style.height = '0px'
             textareaRef.current.style.height = textareaRef.current.scrollHeight + 'px'
         }
+    //     ferdferf
     }, [text])
 
     const addMessage = () => {
